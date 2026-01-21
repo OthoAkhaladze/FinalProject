@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gradient_bg"
+    tools:context=".PethagorActivity">
+
+    <ImageView
+        android:id="@+id/pifImageView"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_marginTop="20dp"
+        android:background="@drawable/rtriangle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextA"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/custom_input"
+        android:fontFamily="@font/tbc_light"
+        android:hint="შეიყვანეთ კატეტი (a)"
+        android:inputType="number"
+        android:padding="15dp"
+        android:textColor="@color/white"
+        android:textColorHint="#99FFFFFF"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/pifImageView" />
+
+    <EditText
+        android:id="@+id/editTextB"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="20dp"
+
+        android:background="@drawable/custom_input"
+        android:fontFamily="@font/tbc_light"
+        android:hint="შეიყვანეთ კატეტი (b)"
+        android:inputType="number"
+        android:padding="15dp"
+        android:textColor="@color/white"
+        android:textColorHint="#99FFFFFF"
+        android:textSize="13sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextA" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/submitButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/button_background"
+        android:fontFamily="@font/tbc_bold"
+        android:text="გამოთვლა"
+        android:textColor="#6065D8"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/editTextB" />
+
+    <TextView
+        android:id="@+id/resultTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/tbc_medium"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/submitButton" />
+
+    <ScrollView
+        android:id="@+id/scrollView3"
+        android:layout_width="match_parent"
+        android:layout_height="210dp"
+        android:visibility="invisible"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/resultTextView"
+>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="20dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/tbc_regular"
+                android:text="შენიშვნა: ფორმულის გამოსაყენებლად, თქვენ უნდა იცოდეთ სამკუთხედის კათეტები. პითაგორას სახელს ატარებს თეორემა: მართკუთხა სამკუთხედის ჰიპოტენუზაზე აგებული კვადრატის ფართობი ტოლია კათეტებზე აგებული კვადრატების ფართობთა ჯამის. სამართლიანია შებრუნებული მტკიცებულებაც: თუ სამკუთხედის გვერდები a,b,c აკმაყოფილებენ პითაგორას პირობას:a2+b2=c2, მაშინ სამკუთხედი იქნება მართკუთხა, c გვედის პირდაპირ მდებარე მართი კუთხით.
+  დიდხანს თვლიდნენ, რომ პითაგორამდე ეს თეორემა არ იყო ცნობილი, ამიტომაც დაარქვეს მისი სახელი, მაგრამ ცნობილია, რომ პითაგორამდე მას იყენებდნენ ძველი ეგვიპტელები, ბაბილონელები, ჩინელები, ინდუსები და ძველი სამყაროს ხალხები სხვადასხვა ამოცანების ამოსახსნელად. ამრიგად, მართკუთხა სამკუთხედის გვერდებს შორის დამოკიდებულების აღმოჩენის მიკუთვნება პითაგორასათვის არ შეიძლება. მან მხოლოდ მოგვცა ამ თეორემის პირველი განზოგადება და მკაცრი დამტკიცება, გადაიტანა ეს მტკიცებულება პრაქტიკიდან მეცნიერებაში.
+            ამიტომ, თეორემის დამტკიცებასთან ერთად, პითაგორიელებმა მიაგნეს ე.წ. „პითაგორას“ რიცხვებს (n, (n2-1)/2, (n2+1)/2, სადაც n კენტი რიცხვია) სამეულის უსასრულო მწკრივის პოვნის წესს."
+                android:textColor="@color/white" />
+        </LinearLayout>
+    </ScrollView>
+
+    <TextView
+        android:id="@+id/infoTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:text="ინფორმაცია ▼"
+        android:textColor="@color/white"
+        android:visibility="visible"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView3"
+        app:layout_constraintStart_toStartOf="parent"
+ />
+
+    <TextView
+        android:id="@+id/textView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:text="ინფორმაცია ▲"
+        android:textColor="@color/white"
+        android:visibility="gone"
+        app:layout_constraintBottom_toTopOf="@+id/scrollView3"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

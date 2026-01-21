@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+        <item android:name="android:textSize">24sp</item>
+        <item android:name="android:textColor">@color/black</item>
+        <item android:name="android:gravity">center</item>
+        <item android:name="fontFamily">sans-serif-light</item>
+</resources>

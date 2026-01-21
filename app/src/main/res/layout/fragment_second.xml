@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".screens.SecondFragment">
+
+    <LinearLayout
+
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent">
+
+
+        <ImageView
+            android:layout_marginTop="30dp"
+            android:id="@+id/logoImg"
+            android:background="@drawable/logo"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_gravity="center"
+            />
+
+        <TextView
+            android:id="@+id/helloTextView"
+            android:layout_marginHorizontal="20dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="აირჩიეთ სასურველი სერვისი"
+            android:gravity="center"
+            android:layout_gravity="center"
+            android:fontFamily="@font/tbc_light"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:textColor="#FFFFFF"
+            android:layout_marginTop="20dp" />
+
+
+        <TextView
+            android:layout_marginTop="30dp"
+            android:layout_marginHorizontal="20dp"
+            android:id="@+id/pifagorTextView"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="35dp"
+            android:fontFamily="@font/tbc_black"
+            android:text="პითაგორას თეორემა"
+            android:textColor="#6A7BC6"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/QuestionText"
+            android:background="@drawable/button_background"/>
+
+        <TextView
+            android:background="@drawable/button_background"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="20dp"
+            android:id="@+id/squareTextView"
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="35dp"
+            android:fontFamily="@font/tbc_black"
+            android:text="ჰერონის თეორემა"
+            android:textColor="#6A7BC6"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/QuestionText" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="35dp"
+            android:background="@drawable/button_background"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="20dp"
+            android:id="@+id/eqTextView"
+            android:fontFamily="@font/tbc_black"
+            android:text="კვადრატული განტოლება"
+            android:textColor="#6A7BC6"
+            android:textSize="15sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/squareTextView" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:gravity="center"
+            android:layout_height="35dp"
+            android:background="@drawable/button_background"
+            android:layout_marginTop="10dp"
+            android:layout_marginHorizontal="20dp"
+            android:id="@+id/pointTextView"
+            android:fontFamily="@font/tbc_black"
+            android:text="მანძილი წერტილებს შორის"
+            android:textColor="#6A7BC6"
+            android:textSize="15sp" />
+
+
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
